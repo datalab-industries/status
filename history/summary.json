@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 1272,
-    "timeDay": 1523,
+    "time": 1274,
+    "timeDay": 1965,
     "timeWeek": 1546,
-    "timeMonth": 1610,
-    "timeYear": 1311,
+    "timeMonth": 1616,
+    "timeYear": 1313,
     "dailyMinutesDown": {
       "2026-01-31": 146,
       "2026-05-14": 147
@@ -25,21 +25,22 @@
     "url": "https://odbx.science",
     "icon": "https://icons.duckduckgo.com/ip3/odbx.science.ico",
     "slug": "odbx",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 661,
-    "timeDay": 948,
-    "timeWeek": 656,
-    "timeMonth": 689,
-    "timeYear": 653,
+    "timeDay": 0,
+    "timeWeek": 669,
+    "timeMonth": 685,
+    "timeYear": 652,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
-      "2026-09-04": 20
+      "2026-09-04": 20,
+      "2026-12-03": 1
     }
   },
   {
@@ -47,21 +48,22 @@
     "url": "https://optimade.odbx.science/v1/structures",
     "icon": "https://icons.duckduckgo.com/ip3/optimade.odbx.science.ico",
     "slug": "odbx-optimade",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
-    "time": 1082,
-    "timeDay": 1421,
-    "timeWeek": 1013,
-    "timeMonth": 1035,
-    "timeYear": 1085,
+    "time": 1083,
+    "timeDay": 0,
+    "timeWeek": 1003,
+    "timeMonth": 1034,
+    "timeYear": 1084,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
-      "2026-09-04": 20
+      "2026-09-04": 20,
+      "2026-12-03": 1
     }
   },
   {
@@ -69,21 +71,22 @@
     "url": "https://optimade-gnome.odbx.science/v1/structures",
     "icon": "https://icons.duckduckgo.com/ip3/optimade-gnome.odbx.science.ico",
     "slug": "odbx-optimade-2",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 2270,
-    "timeDay": 2801,
-    "timeWeek": 2086,
-    "timeMonth": 1870,
-    "timeYear": 2250,
+    "timeDay": 0,
+    "timeWeek": 2157,
+    "timeMonth": 1877,
+    "timeYear": 2249,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
-      "2026-09-04": 19
+      "2026-09-04": 19,
+      "2026-12-03": 1
     }
   },
   {
@@ -91,21 +94,22 @@
     "url": "https://optimade-misc.odbx.science/v1/structures",
     "icon": "https://icons.duckduckgo.com/ip3/optimade-misc.odbx.science.ico",
     "slug": "odbx-optimade-3",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 1279,
-    "timeDay": 1555,
-    "timeWeek": 1182,
-    "timeMonth": 1165,
+    "timeDay": 0,
+    "timeWeek": 1196,
+    "timeMonth": 1168,
     "timeYear": 1274,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
-      "2026-09-04": 19
+      "2026-09-04": 19,
+      "2026-12-03": 0
     }
   }
 ]
