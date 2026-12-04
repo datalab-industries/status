@@ -26,11 +26,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/odbx.science.ico",
     "slug": "odbx",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
+    "uptime": "99.89%",
+    "uptimeDay": "95.70%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.85%",
     "time": 661,
     "timeDay": 0,
     "timeWeek": 669,
@@ -40,7 +40,7 @@
       "2026-02-22": 419,
       "2026-05-23": 264,
       "2026-09-04": 20,
-      "2026-12-03": 1
+      "2026-12-03": 62
     }
   },
   {
@@ -49,11 +49,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/optimade.odbx.science.ico",
     "slug": "odbx-optimade",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
+    "uptime": "99.89%",
+    "uptimeDay": "95.72%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.85%",
     "time": 1083,
     "timeDay": 0,
     "timeWeek": 1003,
@@ -63,7 +63,7 @@
       "2026-02-22": 419,
       "2026-05-23": 264,
       "2026-09-04": 20,
-      "2026-12-03": 1
+      "2026-12-03": 62
     }
   },
   {
@@ -72,21 +72,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/optimade-gnome.odbx.science.ico",
     "slug": "odbx-optimade-2",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
+    "uptime": "99.89%",
+    "uptimeDay": "95.73%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.85%",
     "time": 2270,
     "timeDay": 0,
     "timeWeek": 2157,
     "timeMonth": 1877,
-    "timeYear": 2249,
+    "timeYear": 2247,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
       "2026-09-04": 19,
-      "2026-12-03": 1
+      "2026-12-03": 61
     }
   },
   {
@@ -95,21 +95,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/optimade-misc.odbx.science.ico",
     "slug": "odbx-optimade-3",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
+    "uptime": "99.89%",
+    "uptimeDay": "95.75%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.85%",
     "time": 1279,
     "timeDay": 0,
     "timeWeek": 1196,
     "timeMonth": 1168,
-    "timeYear": 1274,
+    "timeYear": 1273,
     "dailyMinutesDown": {
       "2026-02-22": 419,
       "2026-05-23": 264,
       "2026-09-04": 19,
-      "2026-12-03": 0
+      "2026-12-03": 61
     }
   }
 ]
